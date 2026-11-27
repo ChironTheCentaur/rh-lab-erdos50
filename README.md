@@ -7,8 +7,8 @@ Author: Sky ([@ChironTheCentaur](https://github.com/ChironTheCentaur)). Standalo
 > shows nothing beyond Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 > **Erdős Problem #50 itself is NOT solved here.** formal-conjectures' `erdos_50` (category research open, the $250
-> problem: no x in [0,1] where f has a finite positive derivative) is left open. `PlantedSorry.lean` states it with
-> `sorry` precisely so that the axiom audit is shown to flag it. What is proved is the known, already-solved
+> problem: no x in [0,1] where f has a finite positive derivative) is left open, and nothing in this package proves
+> it. What is proved is the known, already-solved
 > statement `erdos_50_singular` and three partial results toward the open one, listed below.
 
 ## The theorem
@@ -87,8 +87,7 @@ It runs `lake exe cache get` and `lake build` (every module), then:
 
 * `AxiomAudit.lean`: 106 `#print axioms` lines. PASS needs every one to report only standard axioms, and the
   set of reported names to equal the set listed.
-* `PlantedSorry.lean`: formal-conjectures' open `erdos_50`, left as `sorry`, which the audit must report as `sorryAx`,
-  so the audit is shown able to fail.
+* `PlantedSorry.lean`: a planted `sorry` that the audit must report as `sorryAx`, so the audit is shown able to fail.
 * `controls/Erdos50FCPlant.lean`, `Erdos50R3Plant.lean`, `Erdos50R4aPlant.lean`, `Erdos50R4bPlant.lean`: 40 false
   variants (wrong interval, missing hypothesis, wrong constant, the open problem claimed) that must fail at exactly
   the expected lines, beside true restatements, which must be accepted.
