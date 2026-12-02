@@ -1,6 +1,10 @@
-import LeanClassics.ChebyshevIdentity
-import Mathlib.Analysis.SpecialFunctions.Stirling
-import Mathlib.NumberTheory.Chebyshev
+module
+
+public import LeanClassics.ChebyshevIdentity
+public import Mathlib.Analysis.SpecialFunctions.Stirling
+public import Mathlib.NumberTheory.Chebyshev
+
+
 
 /-!
 # Explicit Mertens-type bounds for the primorial bound (rung R2, session 2)
@@ -17,6 +21,8 @@ All unconditional, with explicit constants. `θ` and `ψ` are Mathlib's `Chebysh
 * `theta_ge_third`: `θ(n) ≥ n/3` for `n ≥ 2000` (with `|ψ − θ| ≤ 2 √x log x`,
   Mathlib `abs_psi_sub_theta_le_sqrt_mul_log`).
 -/
+
+@[expose] public section
 
 open Real Finset
 

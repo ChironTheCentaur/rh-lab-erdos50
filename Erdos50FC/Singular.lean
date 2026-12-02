@@ -1,6 +1,10 @@
-import Erdos50FC.Continuous
-import Erdos50FC.SingularAnalysis
-import LeanClassics.RobinMertensExplicit
+module
+
+public import Erdos50FC.Continuous
+public import Erdos50FC.SingularAnalysis
+public import LeanClassics.RobinMertensExplicit
+
+
 
 /-!
 # Erdős #50, rung R4b: `f' = 0` a.e. on `[0,1]` (Erdős 1939), hence FC's `erdos_50_singular`
@@ -15,6 +19,8 @@ For `N = y⁸`, R4a's decomposition `f(c) = ∑_{T ⊆ P_N} G_N(c/h_T)/w_T` is f
 * tail `G_N(1-η) ≤ 2/(Nη)` (Markov on `∑_{p ∣ n} 1/p`, all `p > N`);
 * error and cover length `≪ log y / y`.
 -/
+
+@[expose] public section
 
 open Filter Finset Real Topology MeasureTheory
 open scoped Nat

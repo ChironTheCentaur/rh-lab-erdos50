@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # Erdős #50, rung R4b-1: the real-analysis half of `f' = 0` a.e.
@@ -13,6 +17,8 @@ No number theory here.
   `∫_U F' ≥ ∑_{i∈good} aᵢ (B - (G(1-ηᵢ) - G 0))`, with `vol U ≤ ∑_{i∈good} hᵢ ηᵢ`.
   The copies `G(·/hᵢ)` all carry the same share `B` of derivative mass, which is the whole point.
 -/
+
+@[expose] public section
 
 open MeasureTheory Set Filter
 open scoped Topology ENNReal

@@ -1,1 +1,4 @@
-import Erdos50FC
+module
+
+public import Erdos50FC
+

@@ -16,3 +16,6 @@ rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 name = "Erdos50"
 roots = ["Erdos50"]
 globs = ["Erdos50", "Erdos50FC", "Erdos50FC.+", "LeanClassics.+", "Zeta23.+"]
+
+[[lean_lib]]
+name = "Palomar"

@@ -13,9 +13,15 @@ The Euler product gives log ζ(σ) = ∑_p p^{−σ} + ∑_p δ(p^{−σ}), δ(y
 log ζ(σ) + log ε → 0 because (s − 1)ζ(s) → 1. With ∑_p δ(p^{−σ}) → E = ∑_p δ(1/p), B + E = γ.
 Then ∑_{p ≤ x} −log(1 − 1/p) = P(x) + ∑_{p ≤ x} δ(1/p) → log log x + γ, and exponentiate.
 -/
-import LeanClassics.MertensSecond
-import Mathlib.NumberTheory.EulerProduct.DirichletLSeries
-import Mathlib.Analysis.Normed.Group.Tannery
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
+public import LeanClassics.MertensSecond
+public import Mathlib.NumberTheory.EulerProduct.DirichletLSeries
+public import Mathlib.Analysis.Normed.Group.Tannery
+
+
+@[expose] public section
 
 open Real Finset Filter Asymptotics MeasureTheory Set Topology
 

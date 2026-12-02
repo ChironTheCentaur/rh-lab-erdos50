@@ -1,4 +1,8 @@
-import Erdos50FC.Residual
+module
+
+public import Erdos50FC.Residual
+
+
 
 /-!
 # Erdős #50, rung R4a: the distribution function is continuous on `[0,1]`
@@ -26,6 +30,8 @@ Fix `N ≥ 2`, `Q = {p ≤ N prime}`, `T(n) = {p ∈ Q : p ∣ n}`, `h_T = ∏_{
    which tends to 0 (`∑ 1/p = ∞`, R3's `exists_sprod_lt`).
 5. *At `c = 0`* (`hd_S_small`): Markov on `∑_{p ∣ n, p > Y} 1/p` gives `d{φ(n) < εn} ≤ 4/Y` for `ε ≤ ρ_Y/2`.
 -/
+
+@[expose] public section
 
 open Filter Finset Real Topology
 open scoped Nat

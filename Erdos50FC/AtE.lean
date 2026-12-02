@@ -1,5 +1,9 @@
-import Erdos50FC.Statement
-import LeanClassics.MertensThird
+module
+
+public import Erdos50FC.Statement
+public import LeanClassics.MertensThird
+
+
 
 /-!
 # Erdős #50 at the points `φ(m)/m` (rung R1)
@@ -18,6 +22,8 @@ Coprimality to `P` has density `ρ = φ(P)/P = ∏_{p ≤ Y}(1 − 1/p)`, and Ma
 `f(t) − f(t(1 − ε)) ≥ (ρ − 2/(εY))/m`. With `Y ≈ ε⁻²` and Mertens' third theorem, `ρ ≫ 1/log(1/ε)`, so the
 left difference quotient is `≫ 1/(ε log(1/ε)) → ∞`, which no derivative allows.
 -/
+
+@[expose] public section
 
 open Filter Finset Real Topology
 open scoped Nat

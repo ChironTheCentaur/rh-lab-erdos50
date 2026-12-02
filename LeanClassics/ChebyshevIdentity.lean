@@ -1,4 +1,8 @@
-import LeanClassics.RatioSums
+module
+
+public import LeanClassics.RatioSums
+
+
 
 /-!
 # Chebyshev's identity `∑_{d ≤ N} Λ(d) ⌊N/d⌋ = log N!`
@@ -15,6 +19,8 @@ give the identity. `N! ≤ N^N` (Mathlib's `Nat.factorial_le_pow`) and `N^N/N! �
 (Mathlib's `Real.pow_div_factorial_le_exp`) give `N log N − N ≤ log N! ≤ N log N`. Since
 `Λ ≥ 0` and `⌊N/d⌋ ≤ N/d`, `N ∑_{d ≤ N} Λ(d)/d ≥ log N!`.
 -/
+
+@[expose] public section
 
 open Real Finset
 

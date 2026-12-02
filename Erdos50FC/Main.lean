@@ -1,4 +1,8 @@
-import Erdos50FC.AtE
+module
+
+public import Erdos50FC.AtE
+
+
 
 /-!
 # Erdős #50 holds at every point of `E = {φ(m)/m}` (rung R1)
@@ -9,6 +13,8 @@ there is no `y` (positive or not) with `HasDerivWithinAt f y (Icc 0 1) (φ m / m
 `Erdos50.AtE.erdos_50_on_E` restates it in the shape of formal-conjectures' open `erdos_50`, restricted to
 `x ∈ E`.
 -/
+
+@[expose] public section
 
 open Filter Set Finset Real Topology
 open scoped Nat

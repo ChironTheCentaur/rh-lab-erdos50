@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # Formal-conjectures definitions for Erdős Problem 50, copied verbatim
@@ -12,6 +16,8 @@ Source: google-deepmind/formal-conjectures @ `ea8e3e198ded6fc73efb7f5653b74b28ac
 
 `controls/erdos50_fc_fidelity.py` compares these blocks with the FC source text.
 -/
+
+@[expose] public section
 
 open Filter Set MeasureTheory Topology
 open scoped Nat Topology

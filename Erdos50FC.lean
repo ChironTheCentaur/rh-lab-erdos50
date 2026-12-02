@@ -1,7 +1,10 @@
-import Erdos50FC.Statement
-import Erdos50FC.AtE
-import Erdos50FC.Main
-import Erdos50FC.Residual
-import Erdos50FC.Continuous
-import Erdos50FC.SingularAnalysis
-import Erdos50FC.Singular
+module
+
+public import Erdos50FC.Statement
+public import Erdos50FC.AtE
+public import Erdos50FC.Main
+public import Erdos50FC.Residual
+public import Erdos50FC.Continuous
+public import Erdos50FC.SingularAnalysis
+public import Erdos50FC.Singular
+

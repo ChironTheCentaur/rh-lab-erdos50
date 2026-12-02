@@ -1,4 +1,8 @@
-import Erdos50FC.Main
+module
+
+public import Erdos50FC.Main
+
+
 
 /-!
 # Erdős #50 on a residual set (rung R3)
@@ -25,6 +29,8 @@ Proof.
 4. So `U_M = interior {x : good at level M} ∪ (Icc 0 1)ᶜ` is open and dense, and Baire (`residual ℝ` is closed
    under countable intersections) finishes.
 -/
+
+@[expose] public section
 
 open Filter Set Finset Real Topology
 open scoped Nat

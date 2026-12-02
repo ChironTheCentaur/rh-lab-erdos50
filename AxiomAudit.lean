@@ -1,4 +1,9 @@
-import Erdos50
+module
+
+public import Erdos50
+
+
+@[expose] public section
 
 #print axioms Erdos50.AtE.one_sub_sum_le_prod
 #print axioms Erdos50.AtE.totient_eq_mul_prod
