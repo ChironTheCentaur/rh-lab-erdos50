@@ -20,15 +20,24 @@ classification:
   - 11A25
   - 26A30
 sources:
+- title: On the smoothness of the asymptotic distribution of additive arithmetical functions
+  authors:
+  - Paul Erdős
+  type: paper
+  location: American Journal of Mathematics 61 (1939), 722-725
+  relationship: formalizes
+  author_endorsement: n/a
+  note: Establishes that the asymptotic distribution function of φ(n)/n is continuous and purely singular
+    on [0, 1] (`Erdos50.erdos_50_singular`).
 - title: Some of my favourite problems in number theory, combinatorics, and geometry
   authors:
   - Paul Erdős
   type: paper
   location: Resenhas IME-USP 2(2) (1995), 165-186
-  relationship: formalizes
+  relationship: background
   author_endorsement: n/a
-  note: 'States the pure singularity of the Schoenberg distribution function of φ(n)/n and poses Erdős
-    Problem #50.'
+  note: 'Survey paper recalling the pure singularity of the φ(n)/n distribution function and posing the
+    open differentiability question (Erdős Problem #50).'
 - title: On asymptotic distributions of arithmetical functions
   authors:
   - I. J. Schoenberg
@@ -64,21 +73,34 @@ automation:
   notes: Directed and maintained by Skyler Niedzielski using AI coding agents for proof search and Lean
     formalization, with automated statement-fidelity and axiom checks.
 fidelity:
-  divergences: None relative to FormalConjectures/ErdosProblems/50.lean; Set.HasDensity, IsDistributionOfPhiRatio,
-    IsPurelySingularOn, and erdos_50_singular match verbatim.
+  divergences: None relative to FormalConjectures/ErdosProblems/50.lean at commit ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8;
+    `Set.HasDensity`, `IsDistributionOfPhiRatio`, `IsPurelySingularOn`, and `erdos_50_singular` match
+    verbatim.
 review:
   status: self-assessed
   reviewers:
   - Skyler Niedzielski
-  notes: 'All target theorems were checked verbatim against google-deepmind/formal-conjectures, compiled
-    cleanly under Lean 4.35.0, and audited with #print axioms.'
+  notes: 'Target theorem checked verbatim against google-deepmind/formal-conjectures at commit ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8,
+    compiled cleanly under Lean 4.35.0, and audited with #print axioms.'
 alignment:
   namespace: Erdos50
   statements:
-  - source: Erdős (1995), pure singularity of the distribution function of φ(n)/n
+  - source: Erdős (1939), pure singularity of the distribution function of φ(n)/n
     lean: Erdos50.erdos_50_singular
     module: Palomar.Solution
     status: proved
     note: Delegates to Erdos50.Sing.erdos_50_singular.
 acknowledgements: Built on Lean 4, Mathlib, and problem statements from google-deepmind/formal-conjectures
   and erdosproblems.com.
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8/FormalConjectures/ErdosProblems/50.lean
+  relationship: builds-on
+  note: Reproduces `IsDistributionOfPhiRatio`, `IsPurelySingularOn`, and `erdos_50_singular` verbatim.
+- id: https://github.com/anthropics/zeta-23-lean/tree/e1a4e6508154ea59f030480661590a9fe3018011
+  relationship: adapts
+  note: Adapts a subset of Anthropic PBC's zeta-23-lean (Apache-2.0, `Zeta23/`), ported to Lean v4.35.0
+    / Mathlib `56a005855ea1`, for analytic number theory, explicit-formula, and zeta-function infrastructure.
+- id: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/6a380f0c4658c04a420a9eb00b1ed62a1e3fde01
+  relationship: adapts
+  note: Transitively adapts modules from PrimeNumberTheoremAnd (Apache-2.0, tag v4.32.2) included under
+    `Zeta23/FromPNTPlus/` via zeta-23-lean, preserving upstream file notices and commit provenance.
